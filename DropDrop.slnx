@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DropDrop.Application/DropDrop.Application.csproj" />
+  <Project Path="DropDrop.Domain/DropDrop.Domain.csproj" />
+  <Project Path="DropDrop.Infrastructure/DropDrop.Infrastructure.csproj" />
+  <Project Path="DropDrop.Shared/DropDrop.Shared.csproj" />
+  <Project Path="DropDrop.Web/DropDrop.Web.Client/DropDrop.Web.Client.csproj" />
+  <Project Path="DropDrop.Web/DropDrop.Web/DropDrop.Web.csproj" />
+</Solution>
